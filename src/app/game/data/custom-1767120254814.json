@@ -1,0 +1,61 @@
+{
+  "id": "custom-1767120254814",
+  "name": "hyuhh",
+  "arena": {
+    "width": 800,
+    "height": 500
+  },
+  "startLine": {
+    "x1": 88.5,
+    "y1": 82,
+    "x2": 103.5,
+    "y2": 136
+  },
+  "finishLine": {
+    "x1": 111.5,
+    "y1": 429,
+    "x2": 111.5,
+    "y2": 469
+  },
+  "obstacles": [
+    {
+      "id": 1,
+      "x": 192.5,
+      "y": 96,
+      "type": "vertical",
+      "angle": 90,
+      "jumpDirection": "E"
+    },
+    {
+      "id": 2,
+      "x": 502.5,
+      "y": 98,
+      "type": "vertical",
+      "angle": 90,
+      "jumpDirection": "E"
+    },
+    {
+      "id": 3,
+      "x": 328.5,
+      "y": 263,
+      "type": "vertical",
+      "angle": -133,
+      "jumpDirection": "NW"
+    },
+    {
+      "id": 4,
+      "x": 211.5,
+      "y": 374,
+      "type": "vertical",
+      "angle": -133,
+      "jumpDirection": "NW"
+    }
+  ],
+  "routePath": "M 96 109\nL 192.5 96\nQ 347.5 97 502.5 98\nQ 415.5 180.5 328.5 263\nQ 270 318.5 211.5 374\nQ 161.5 411.5 111.5 449",
+  "correctOrder": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

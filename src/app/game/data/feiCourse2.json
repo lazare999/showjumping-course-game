@@ -1,0 +1,41 @@
+{
+  "id": "fei-2",
+  "name": "FEI CSI Course – 1.40m",
+  "arena": {
+    "width": 750,
+    "height": 450
+  },
+  "startLine": {
+    "x1": 60,
+    "y1": 190,
+    "x2": 60,
+    "y2": 230
+  },
+  "finishLine": {
+    "x1": 380,
+    "y1": 200,
+    "x2": 380,
+    "y2": 240
+  },
+  "obstacles": [
+    { "id": 1, "x": 160, "y": 200, "type": "vertical", "angle": 0 },
+    { "id": 2, "x": 300, "y": 110, "type": "oxer", "angle": 30 },
+    { "id": 3, "x": 480, "y": 95, "type": "vertical", "angle": 45 },
+    { "id": 4, "x": 620, "y": 140, "type": "oxer", "angle": 90 },
+    { "id": 5, "x": 600, "y": 280, "type": "vertical", "angle": 135 },
+    { "id": 6, "x": 450, "y": 340, "type": "oxer", "angle": 180 },
+    { "id": 7, "x": 280, "y": 320, "type": "vertical", "angle": 210 },
+    { "id": 8, "x": 150, "y": 280, "type": "oxer", "angle": 240 },
+    { "id": 9, "x": 200, "y": 160, "type": "vertical", "angle": 270 },
+    { "id": 10, "x": 380, "y": 220, "type": "oxer", "angle": 315 }
+  ],
+  "correctOrder": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+}
+
+
+
+
+
+
+
+

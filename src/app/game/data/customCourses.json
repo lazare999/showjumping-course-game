@@ -1,0 +1,124 @@
+{
+  "custom-1767120254814": {
+    "id": "custom-1767120254814",
+    "name": "hyuhh",
+    "arena": {
+      "width": 800,
+      "height": 500
+    },
+    "startLine": {
+      "x1": 88.5,
+      "y1": 82,
+      "x2": 103.5,
+      "y2": 136
+    },
+    "finishLine": {
+      "x1": 111.5,
+      "y1": 429,
+      "x2": 111.5,
+      "y2": 469
+    },
+    "obstacles": [
+      {
+        "id": 1,
+        "x": 192.5,
+        "y": 96,
+        "type": "vertical",
+        "angle": 90,
+        "jumpDirection": "E"
+      },
+      {
+        "id": 2,
+        "x": 502.5,
+        "y": 98,
+        "type": "vertical",
+        "angle": 90,
+        "jumpDirection": "E"
+      },
+      {
+        "id": 3,
+        "x": 328.5,
+        "y": 263,
+        "type": "vertical",
+        "angle": -133,
+        "jumpDirection": "NW"
+      },
+      {
+        "id": 4,
+        "x": 211.5,
+        "y": 374,
+        "type": "vertical",
+        "angle": -133,
+        "jumpDirection": "NW"
+      }
+    ],
+    "routePath": "M 96 109\nL 192.5 96\nQ 347.5 97 502.5 98\nQ 415.5 180.5 328.5 263\nQ 270 318.5 211.5 374\nQ 161.5 411.5 111.5 449",
+    "correctOrder": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "custom-1767364245237": {
+    "id": "custom-1767364245237",
+    "name": "assss",
+    "arena": {
+      "width": 800,
+      "height": 500
+    },
+    "startLine": {
+      "x1": 255.5,
+      "y1": 150,
+      "x2": 285.5,
+      "y2": 150
+    },
+    "finishLine": {
+      "x1": 734.5,
+      "y1": 422,
+      "x2": 734.5,
+      "y2": 462
+    },
+    "obstacles": [
+      {
+        "id": 1,
+        "x": 357.5,
+        "y": 123,
+        "type": "vertical",
+        "angle": 90,
+        "jumpDirection": "E"
+      },
+      {
+        "id": 2,
+        "x": 572.5,
+        "y": 258,
+        "type": "vertical",
+        "angle": 122,
+        "jumpDirection": "NE"
+      },
+      {
+        "id": 3,
+        "x": 201.5,
+        "y": 374,
+        "type": "vertical",
+        "angle": -107,
+        "jumpDirection": "W"
+      },
+      {
+        "id": 4,
+        "x": 632.5,
+        "y": 418,
+        "type": "vertical",
+        "angle": 96,
+        "jumpDirection": "E"
+      }
+    ],
+    "routePath": "M 270.5 150\nL 357.5 123\nQ 465 190.5 572.5 258\nQ 387 316 201.5 374\nQ 417 396 632.5 418\nQ 683.5 430 734.5 442",
+    "correctOrder": [
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "fei-1",
+  "name": "FEI Style Training – 1.30m",
+  "arena": {
+    "width": 700,
+    "height": 420
+  },
+  "startLine": {
+    "x1": 50,
+    "y1": 200,
+    "x2": 50,
+    "y2": 240
+  },
+  "finishLine": {
+    "x1": 120,
+    "y1": 280,
+    "x2": 120,
+    "y2": 320
+  },
+  "obstacles": [
+    { "id": 1, "x": 150, "y": 180, "type": "vertical", "angle": 0 },
+    { "id": 2, "x": 280, "y": 100, "type": "oxer", "angle": 45 },
+    { "id": 3, "x": 450, "y": 90, "type": "vertical", "angle": 60 },
+    { "id": 4, "x": 580, "y": 150, "type": "oxer", "angle": 120 },
+    { "id": 5, "x": 550, "y": 280, "type": "vertical", "angle": 150 },
+    { "id": 6, "x": 400, "y": 330, "type": "oxer", "angle": 180 },
+    { "id": 7, "x": 250, "y": 300, "type": "vertical", "angle": 225 },
+    { "id": 8, "x": 130, "y": 250, "type": "vertical", "angle": 270 }
+  ],
+  "correctOrder": [1, 2, 3, 4, 5, 6, 7, 8]
+}
+
+
+
+
+
+
+
+

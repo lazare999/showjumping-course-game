@@ -1,0 +1,40 @@
+{
+  "id": "fei-3",
+  "name": "FEI Memory Challenge",
+  "arena": {
+    "width": 750,
+    "height": 450
+  },
+  "startLine": {
+    "x1": 80,
+    "y1": 120,
+    "x2": 80,
+    "y2": 160
+  },
+  "finishLine": {
+    "x1": 520,
+    "y1": 220,
+    "x2": 520,
+    "y2": 260
+  },
+  "obstacles": [
+    { "id": 1, "x": 180, "y": 130, "type": "vertical", "angle": 15 },
+    { "id": 2, "x": 380, "y": 85, "type": "oxer", "angle": 45 },
+    { "id": 3, "x": 580, "y": 120, "type": "vertical", "angle": 75 },
+    { "id": 4, "x": 640, "y": 300, "type": "oxer", "angle": 120 },
+    { "id": 5, "x": 480, "y": 360, "type": "vertical", "angle": 150 },
+    { "id": 6, "x": 300, "y": 340, "type": "oxer", "angle": 200 },
+    { "id": 7, "x": 150, "y": 280, "type": "vertical", "angle": 240 },
+    { "id": 8, "x": 320, "y": 200, "type": "oxer", "angle": 290 },
+    { "id": 9, "x": 520, "y": 240, "type": "vertical", "angle": 330 }
+  ],
+  "correctOrder": [1, 2, 3, 4, 5, 6, 7, 8, 9]
+}
+
+
+
+
+
+
+
+

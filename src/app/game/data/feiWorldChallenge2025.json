@@ -1,0 +1,45 @@
+{
+  "id": "fei-world-2025",
+  "name": "FEI World Challenge 2025 - Round 1 (1.30m)",
+  "arena": {
+    "width": 800,
+    "height": 500
+  },
+  "startLine": {
+    "x1": 60,
+    "y1": 250,
+    "x2": 60,
+    "y2": 290
+  },
+  "finishLine": {
+    "x1": 720,
+    "y1": 240,
+    "x2": 720,
+    "y2": 280
+  },
+  "obstacles": [
+    { "id": 1, "x": 180, "y": 250, "type": "oxer", "angle": 0 },
+    { "id": 2, "x": 320, "y": 180, "type": "vertical", "angle": 45 },
+    { "id": 3, "x": 480, "y": 140, "type": "vertical", "angle": 60 },
+    { "id": "4a", "x": 600, "y": 120, "type": "vertical", "angle": 75 },
+    { "id": "4b", "x": 640, "y": 140, "type": "oxer", "angle": 80 },
+    { "id": 5, "x": 650, "y": 280, "type": "vertical", "angle": 135 },
+    { "id": 6, "x": 520, "y": 340, "type": "vertical", "angle": 150 },
+    { "id": 7, "x": 380, "y": 380, "type": "oxer", "angle": 180 },
+    { "id": "8a", "x": 240, "y": 360, "type": "vertical", "angle": 210 },
+    { "id": "8b", "x": 200, "y": 340, "type": "vertical", "angle": 225 },
+    { "id": "8c", "x": 160, "y": 320, "type": "vertical", "angle": 240 },
+    { "id": 9, "x": 200, "y": 200, "type": "vertical", "angle": 270 },
+    { "id": 10, "x": 360, "y": 220, "type": "vertical", "angle": 315 },
+    { "id": 11, "x": 540, "y": 240, "type": "oxer", "angle": 340 }
+  ],
+  "correctOrder": [1, 2, 3, "4a", "4b", 5, 6, 7, "8a", "8b", "8c", 9, 10, 11]
+}
+
+
+
+
+
+
+
+
